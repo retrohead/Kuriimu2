@@ -384,7 +384,6 @@ namespace Komponent.IO
         {
             if (writeNullTerminator)
                 value += "\0";
-
             byte[] bytes = encoding.GetBytes(value);
 
             if (writeLeadingCount)

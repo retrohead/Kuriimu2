@@ -15,9 +15,9 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="Kaligraphy" Version="2.1.25" />
-    <PackageReference Include="Konnect" Version="2.1.75" />
-    <PackageReference Include="Kryptography" Version="2.1.10" />
+    <ProjectReference Include="..\..\..\src\lib\Kaligraphy\Kaligraphy.csproj" />
+    <ProjectReference Include="..\..\..\src\lib\Konnect\Konnect.csproj" />
+    <ProjectReference Include="..\..\..\src\lib\Kryptography\Kryptography.csproj" />
   </ItemGroup>
 
 </Project>
